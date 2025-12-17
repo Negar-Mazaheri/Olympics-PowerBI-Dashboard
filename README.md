@@ -1,4 +1,7 @@
 # 🏅 Olympic Games Data Analysis: Power BI Project
+<p align="center">
+  <img src="firstpage.png" alt="Adventure Works 2020 Power BI Dashboard" width="800">
+</p>
 
 This repository contains a comprehensive **Power BI Dashboard** analyzing historical data from the Olympic Games, dating back to the **1896 Summer Olympics**. The project explores athlete demographics, national performance, and sport-specific trends.
 
